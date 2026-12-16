@@ -14,6 +14,8 @@ CLASES = [
     ("04/11", "Plural de los verbos, preposiciones a / in", "2C (págs. 32–33)"),
     ("11/11", "Datos personales, direcciones, formal (Suo)", "2D (págs. 34–35)"),
     ("18/11", "Al bar: desayuno, prendere, plural, precios", "3A (págs. 39–41)"),
+    ("25/11", "Comidas del día, il cibo, adjetivos, anche / invece", "3B (págs. 42–43)"),
+    ("09/12", "Al ristorante: menú, volere, potere, artículos plurales", "3C (págs. 44–45)"),
 ]
 
 
@@ -794,6 +796,190 @@ def clases():
     s += ascolta_qr(ASCOLTA_QR[9], "c9")
     s += ejercicios(ESERCIZI[9])
     s += tarea("pág. 36, Videocorso, ej. 1 a 4 (con el video) · pág. 38, Test de la Lezione 2 · pág. 195, ej. 1 a 5.")
+    # ================================================================ CLASE 10
+    s += [h1("Clase 10 — 25/11"), info("Libro: Lezione 3B <i>Che cosa mangi?</i> (págs. 42–43) · Vocabulario pág. 164"),
+          sec("En clase"),
+          h2("1. Repaso del bar: tipos de café")]
+    s += pron([["il caffè ristretto", "ris-TRET-to", "espresso corto: menos agua, más fuerte"],
+               ["il caffè macchiato", "mak-KIA-to", "espresso \"manchado\" con un poco de leche (≈ cortado)"],
+               ["il caffè lungo", "LUN-go", "espresso largo: más agua"],
+               ["il caffè doppio", "DOP-pio", "doble"],
+               ["il caffè americano", "a-me-ri-KA-no", "espresso con mucha agua caliente"]],
+              (45, 35, 90))
+    s += [p("<b>30 anni → trent'anni</b> (tren-TAN-ni): delante de vocal, <i>trenta</i> pierde la <i>a</i> y lleva apóstrofe. "
+            "Lo mismo con <i>quarant'anni, cinquant'anni</i>.")]
+
+    s += [h2("2. Los pasti (las comidas del día)")]
+    s += tabla([["Comida", "Se pronuncia", "Horario (libro)", "Verbo"],
+                ["la colazione", "ko-la-TSIO-ne", "7:00 – 10:00", "<b>fare</b> colazione (no tiene verbo propio)"],
+                ["il pranzo", "PRAN-tso", "12:30 – 14:00", "<b>pranzare</b> (almorzar)"],
+                ["la merenda", "me-REN-da", "± 16:00", "fare merenda"],
+                ["la cena", "CHE-na", "19:00 – 21:00", "<b>cenare</b> (cenar)"]],
+               [30, 30, 30, 80])
+    s += tabla([["Frase", "Significa"],
+                ["Faccio colazione alle sette.", "Desayuno a las siete."],
+                ["Faccio <b>la</b> colazione alle sette.", "<b>Preparo</b> el desayuno a las siete."],
+                ["Pranzo all'una. · Ceno alle nove.", "Almuerzo a la una. · Ceno a las nueve."]],
+               [75, 95])
+    s += nota("con artículo (<i>fare <b>la</b> colazione</i>) cambia el sentido: es prepararlo, no comerlo. "
+              "El <b>antipasto</b> (entrada) no se come en casa todos los días: es cosa de restaurante o de ocasión especial.")
+
+    s += [h2("3. <i>Anche</i> e <i>invece</i>")]
+    s += tabla([["Palabra", "Se pronuncia", "Uso", "Ejemplo (pág. 43)"],
+                ["<b>anche</b>", "AN-ke", "también: misma idea", "Andrea Vitali a colazione beve solo un caffè. <b>Anche</b> Moni Ovadia prende solo un caffè."],
+                ["<b>invece</b>", "in-VE-che", "en cambio: idea opuesta", "<b>Invece</b> il critico d'arte Philippe Daverio ama fare una colazione abbondante."]],
+               [20, 22, 33, 95])
+
+    s += [h2("4. Vocabulario: il cibo (la comida)")]
+    s += pron([["il cibo", "CHI-bo", "la comida"],
+               ["il pesce", "PE-she", "pez (vivo) y pescado (comida): misma palabra"],
+               ["la pasta", "PAS-ta", "fideos / pasta"],
+               ["il formaggio", "for-MAD-yo", "queso"],
+               ["il latte", "LAT-te", "leche"],
+               ["il vino rosso / bianco", "ROS-so / BIAN-ko", "vino tinto / blanco"],
+               ["i cereali", "che-re-A-li", "cereales"],
+               ["i pomodori", "po-MO-do-ri", "tomates"],
+               ["la bistecca", "bis-TEK-ka", "bife, costeleta"],
+               ["la frutta", "FRUT-ta", "fruta"],
+               ["la carne", "KAR-ne", "carne"],
+               ["il riso", "RI-so", "arroz"],
+               ["l'insalata", "in-sa-LA-ta", "ensalada"],
+               ["i funghi", "FUN-gui", "hongos (sing. <i>il fungo</i>)"],
+               ["il prosciutto crudo", "pro-SHUT-to KRU-do", "jamón crudo"],
+               ["il prosciutto cotto", "pro-SHUT-to KOT-to", "jamón cocido"],
+               ["il pollo · il salame", "POL-lo · sa-LA-me", "pollo · salame"]])
+    s += sapevi("la <b>bistecca alla fiorentina</b> es un T-bone de vaca (tradicionalmente de raza Chianina) de tres o cuatro dedos de grosor, "
+                "que se sirve <i>al sangue</i>: muy jugosa, casi cruda por dentro. Según el profe, a un argentino acostumbrado al asado bien hecho le cuesta.")
+
+    s += [h2("5. Adjetivos para la comida")]
+    s += tabla([["Adjetivo", "Se pronuncia", "Significa", "Ejemplo"],
+                ["misto / mista", "MIS-to", "mixto/a", "insalata mista"],
+                ["fresco / fresca", "FRES-ko", "fresco/a, recién hecho", "formaggio fresco (mozzarella) · verdura fresca"],
+                ["freddo / fredda", "FRED-do", "frío/a (≈ 4 °C)", "birra fredda · tè freddo"],
+                ["rosso / bianco", "ROS-so / BIAN-ko", "tinto / blanco", "vino rosso · carne bianca"],
+                ["integrale", "in-te-GRA-le", "integral (igual m/f)", "riso integrale · pasta integrale"],
+                ["biologico / -a", "bio-LO-yi-ko", "orgánico/a", "cibo biologico · frutta biologica"],
+                ["stagionato / -a", "sta-yo-NA-to", "estacionado, madurado", "formaggio stagionato (parmigiano)"]],
+               [32, 30, 42, 66])
+    s += [p("El adjetivo concuerda con el sustantivo: <i>vino bianc<b>o</b> → carne bianc<b>a</b></i>. "
+            "Los terminados en <b>-e</b> sirven para los dos: <i>cibo naturale · acqua naturale</i>.")]
+    s += nota("<b>fresco ≠ freddo</b>: un vino blanco <i>fresco</i> está a unos 10 °C; una cerveza <i>fredda</i>, bien helada.")
+    s += corr("es <b>stagionato</b> (sta-yo-NA-to), con <i>gi</i>: en el apunte quedó tachado entre \"spaccionato\" y \"stashionato\".")
+
+    s += [sec("Del libro"),
+          h2("6. <i>Dimmi come mangi</i> (pág. 42–43)")]
+    s += tabla([["Persona", "Qué hace", "Frase"],
+                ["Andrea Vitali (escritor)", "non mangia a colazione", "A colazione beve solo un caffè."],
+                ["Moni Ovadia (actor)", "non mangia a colazione · non mangia carne", "Prende solo un caffè o un tè. È vegetariano."],
+                ["Philippe Daverio (crítico de arte)", "mangia molto a colazione", "Latte con i cereali, pane, pomodori, formaggio fresco e frutta."],
+                ["Licia Colò (periodista)", "mangia cibo biologico", "Per primo riso integrale e per secondo pesce con insalata mista."],
+                ["Pupi Avati (director de cine)", "mangia piatti tradizionali", "A Firenze ordino una bistecca fiorentina e un bicchiere di vino rosso."]],
+               [45, 50, 75])
+    s += corr("<i>Pupi Avati mangia <b>piatti</b> tradizionali</i>, sin <i>un</i>: \"un piatti\" mezcla singular y plural. "
+              "Y <i>Philippe Daverio <b>mangia</b></i> (no \"mangio\", que es <i>io</i>).")
+    s += tabla([["mangiare", "io mangio", "tu mangi", "lui / lei mangia", "noi mangiamo", "voi mangiate", "loro mangiano"]],
+               [22, 22, 20, 26, 26, 26, 26], encabezado=False)
+
+    s += [h2("7. Tarea resuelta — pág. 196")]
+    s += tabla([["Ej.", "Respuesta"],
+                ["7", "pomodoro / burro / insalata / pesce / formaggio / vino / pane / yogurt / riso / latte / bistecca / funghi / salame"],
+                ["8", "fresc<b>o</b> · portoghes<b>e</b> · bianc<b>a</b> · fredd<b>o</b> · frances<b>e</b> · cald<b>o</b> · fresc<b>a</b> · biologic<b>o</b>"],
+                ["9a", "1. vino (rosso, bianco) · 2. succo (di frutta, d'arancia, di pomodoro) · 3. cornetto (integrale, alla crema, al cioccolato) · 4. acqua (naturale, fresca)"],
+                ["9b", "succo di pomodoro · cornetto al cioccolato · cornetto alla crema · vino rosso"],
+                ["10", "1-b · 2-e · 3-a · 4-c · 5-d"],
+                ["11", "verdura · invece · un'insalata · turca · bianco"]],
+               [12, 158])
+    s += LETTURE[10]
+    s += ascolta_qr(ASCOLTA_QR[10], "c10")
+    s += ejercicios(ESERCIZI[10])
+    s += tarea("pág. 196, ej. 7, 8, 9 (a y b), 10 y 11 (resuelta en el punto 7).")
+
+    # ================================================================ CLASE 11
+    s += [h1("Clase 11 — 09/12"), info("Libro: Lezione 3C <i>Al ristorante</i> (págs. 44–45) · Gramática págs. 144–145"),
+          sec("En clase"),
+          h2("1. El agua")]
+    s += pron([["l'acqua naturale", "AK-kua na-tu-RA-le", "agua sin gas"],
+               ["l'acqua frizzante", "frid-DZAN-te", "agua con gas (la palabra del libro)"],
+               ["l'acqua gassata / gasata", "gas-SA-ta / ga-SA-ta", "agua con gas (el profe prefiere <i>gasata</i>)"],
+               ["l'acqua a temperatura ambiente", "tem-pe-ra-TU-ra am-BIEN-te", "agua natural, no fría"]],
+              (55, 50, 65))
+    s += nota("<i>gassata</i> y <i>gasata</i> están aceptadas las dos. En un restaurante también vas a escuchar <i>frizzante</i>.")
+
+    s += [h2("2. El menú italiano (pág. 44)")]
+    s += tabla([["Parte", "Se pronuncia", "Qué es", "Ejemplos (Trattoria da Maria)"],
+                ["<b>antipasti</b>", "an-ti-PAS-ti", "entradas", "bruschetta al pomodoro, prosciutto e melone, affettati (fiambres)"],
+                ["<b>primi</b> (piatti)", "PRI-mi", "primer plato: pasta o arroz, nada más", "riso ai funghi, spaghetti alla carbonara, lasagne"],
+                ["<b>secondi</b> (piatti)", "se-KON-di", "segundo plato: carne o pescado", "pollo arrosto, bistecca, parmigiana di melanzane"],
+                ["<b>contorni</b>", "kon-TOR-ni", "guarniciones", "patate fritte, insalata mista, insalata di pomodori"],
+                ["<b>dolci</b>", "DOL-chi", "postres", "tiramisù, gelato"]],
+               [28, 25, 45, 72])
+    s += pron([["la bruschetta", "brus-KET-ta", "pan tostado con tomate y ajo (¡no \"brusheta\"!)"],
+               ["gli affettati", "af-fet-TA-ti", "fiambres cortados"],
+               ["il piatto del giorno", "PIAT-to del YOR-no", "el plato del día"],
+               ["Mangiamo un primo?", "man-YA-mo", "¿Comemos un primer plato?"]],
+              (45, 40, 85))
+    s += sapevi("el <b>tiramisù</b> (\"levantame\") nació en el Véneto, en la zona de Treviso, en los años 60–70; el Friuli también reclama su origen. "
+                "Lleva bizcochos con café, mascarpone, huevo y cacao.")
+
+    s += [h2("3. Verbos <i>volere</i> (querer) y <i>potere</i> (poder) — irregulares")]
+    s += tabla([["Persona", "VOLERE", "Se pronuncia", "POTERE", "Se pronuncia"],
+                ["io", "voglio", "VO-llo", "posso", "POS-so"], ["tu", "vuoi", "VUOI", "puoi", "PUOI"],
+                ["lui / lei / Lei", "vuole", "VUO-le", "può", "PUÒ"], ["noi", "vogliamo", "vo-LLA-mo", "possiamo", "pos-SIA-mo"],
+                ["voi", "volete", "vo-LE-te", "potete", "po-TE-te"], ["loro", "vogliono", "VO-llo-no", "possono", "POS-so-no"]],
+               [30, 28, 30, 28, 30])
+    s += li("<b>volere</b> + sustantivo: <i>Lei vuole un caffè.</i> · + infinitivo: <i><b>Volete ordinare</b> da bere?</i>",
+            "<b>potere</b> + infinitivo (permiso o posibilidad): <i>Non <b>posso bere</b> vino. · <b>Può prendere</b> la parmigiana.</i>",
+            "<b>può</b> = 3.ª persona: \"él / ella puede\" o, formal, \"usted puede\".")
+    s += nota("se llaman <b>verbi modali</b>: van seguidos de otro verbo en infinitivo, como en español (\"quiero comer\"). "
+              "Recordá: para pedir, <i>vorrei</i> es más amable que <i>voglio</i> (clase 9).")
+
+    s += [h2("4. Artículos determinados en plural")]
+    s += tabla([["Singular", "Plural", "Cuándo", "Ejemplo"],
+                ["il", "<b>i</b>", "masc. + consonante", "il pomodoro → i pomodori · il cameriere → i camerieri"],
+                ["l' (masc.)", "<b>gli</b>", "masc. + vocal", "l'affettato → gli affettati · l'antipasto → gli antipasti"],
+                ["lo", "<b>gli</b>", "masc. + s+cons., z, ps, y", "lo spaghetto → gli spaghetti · lo zaino → gli zaini · lo yogurt → gli yogurt"],
+                ["la", "<b>le</b>", "fem. + consonante", "la patata → le patate · la spremuta → le spremute"],
+                ["l' (fem.)", "<b>le</b>", "fem. + vocal", "l'insalata → le insalate · l'acqua → le acque"]],
+               [20, 15, 40, 95])
+    s += [p("<b>Truco:</b> cómo <b>empieza</b> la palabra te dice el artículo; cómo <b>termina</b>, si es masculino o femenino.")]
+    s += corr("<i>lo psicologo → gli <b>psicologi</b></i> (el sustantivo también va en plural) · "
+              "<i>l'acqua → le <b>acque</b></i> (en el apunte quedó \"le acqua\").")
+    s += tabla([["Singular", "Plural", "Español"],
+                ["lo zio", "gli zii", "el tío → los tíos"], ["la zia", "le zie", "la tía → las tías"]],
+               [40, 40, 60])
+    s += nota("<i>zio</i> empieza con <b>z</b>, por eso va con <b>lo / gli</b> (como <i>lo zaino</i>). Se pronuncia DZI-o.")
+
+    s += [h2("5. Expresiones")]
+    s += pron([["entrambi / entrambe", "en-TRAM-bi", "ambos / ambas"],
+               ["tutti e due / tutte e due", "TUT-ti e DU-e", "los dos / las dos (más común al hablar)"],
+               ["In bocca al lupo!", "in BOK-ka al LU-po", "¡Suerte! (lit. \"en la boca del lobo\")"],
+               ["Crepi (il lupo)!", "KRE-pi", "respuesta: \"¡que se muera (el lobo)!\""]],
+              (50, 40, 80))
+    s += corr("es <b>lupo</b>, con una sola <i>p</i> (en el apunte quedó \"luppo\").")
+    s += sapevi("<i>In bocca al lupo</i> se dice antes de un examen o una prueba difícil, y la respuesta es siempre <i>Crepi!</i>. "
+                "Por superstición, responder <i>Grazie</i> se considera de mala suerte.")
+
+    s += [sec("Del libro"),
+          h2("6. Al ristorante: el diálogo (pág. 44, ej. 1c)")]
+    s += tabla([["Frase", "Quién", "Español"],
+                ["Ecco il menù.", "camarera", "Acá tiene el menú."],
+                ["Intanto volete ordinare qualcosa da bere?", "camarera", "Mientras tanto, ¿quieren pedir algo para tomar?"],
+                ["Sì, grazie. Una bottiglia d'acqua naturale.", "cliente", "Sí, gracias. Una botella de agua sin gas."],
+                ["Per antipasto io prendo gli affettati.", "cliente", "De entrada pido los fiambres."],
+                ["Per me invece una bruschetta.", "cliente", "Para mí, en cambio, una bruschetta."],
+                ["Benissimo. E per primo?", "camarera", "Muy bien. ¿Y de primero?"],
+                ["Io non voglio il primo, prendo un secondo.", "cliente", "No quiero primer plato, pido un segundo."],
+                ["Avete un piatto del giorno?", "cliente", "¿Tienen plato del día?"],
+                ["Può prendere la parmigiana di melanzane.", "camarera", "Puede pedir las berenjenas a la parmesana."],
+                ["Vuole anche un contorno?", "camarera", "¿Quiere también una guarnición?"],
+                ["E Lei, signore, non prende il secondo?", "camarera", "¿Y usted, señor, no pide el segundo?"],
+                ["No, per adesso va bene così.", "cliente", "No, por ahora está bien así."]],
+               [72, 22, 76])
+    s += nota("la camarera trata de <b>Lei</b> a cada cliente (<i>vuole, può</i>) y de <b>voi</b> a los dos juntos (<i>volete</i>).")
+    s += LETTURE[11]
+    s += ascolta_qr(ASCOLTA_QR[11], "c11")
+    s += ejercicios(ESERCIZI[11])
+    s += tarea("Resumen de gramática, págs. 144–145 · pág. 144, ej. 1 y 2 · pág. 145, ej. 3 a 8 · pág. 197, ej. 12, 13 y 14.")
     return s
 
 

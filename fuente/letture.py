@@ -244,3 +244,64 @@ LETTURE[9] = lettura("Un caffè al Gambrinus, a Napoli",
     "el <b>caffè sospeso</b> nació en Nápoles: dejás pago un café para alguien que no puede pagarlo, "
     "y el próximo que lo pide lo toma gratis. Y en Italia pedir un <i>cappuccino</i> después de comer "
     "(sobre todo con la cena) es la forma más rápida de que te reconozcan como turista.")
+
+LETTURE[10] = lettura("Una giornata a tavola con la famiglia Rossi",
+    [esc("Bologna. La famiglia Rossi: Marco (il papà), Giulia (la mamma) e i figli Luca e Sara."),
+     "La mattina, alle sette, la famiglia Rossi fa colazione insieme. Marco beve solo un caffè: non mangia a colazione. "
+     "Invece Luca mangia molto: latte con i cereali, pane, burro e marmellata. Anche Sara ama una colazione abbondante: "
+     "yogurt, frutta fresca e biscotti. Giulia prende un cappuccino e un cornetto al bar, vicino all'ufficio.",
+     "A pranzo, all'una, Marco e Giulia mangiano al lavoro: un panino con prosciutto cotto o un'insalata mista. "
+     "I ragazzi invece pranzano a scuola: pasta al pomodoro, pesce o pollo, e frutta.",
+     "Alle quattro c'è la merenda: per Luca e Sara pane e cioccolata, o un gelato. ",
+     "La sera, alle otto, la famiglia cena a casa. Giulia è vegetariana: non mangia carne e non mangia pesce. "
+     "Anche Sara non mangia carne. Marco invece ama la carne: stasera mangia una bistecca con le patate. "
+     "Da bere? Acqua naturale per i ragazzi, un bicchiere di vino rosso per Marco e vino bianco per Giulia.",
+     dialogo([("Luca", "Mamma, che cosa mangiamo domenica?"),
+              ("Giulia", "Domenica pranziamo dalla nonna: tortellini, come sempre!"),
+              ("Sara", "Evviva! I tortellini della nonna sono buonissimi."),
+              ("Marco", "E io porto il formaggio: un parmigiano stagionato trenta mesi!")])],
+    [["insieme", "juntos"], ["la marmellata", "mermelada"], ["abbondante", "abundante"], ["al lavoro", "en el trabajo"],
+     ["la merenda", "la merienda"], ["la cioccolata", "chocolate"], ["stasera", "esta noche"],
+     ["dalla nonna", "en lo de la abuela"], ["Evviva!", "¡Viva! ¡Bien!"], ["portare", "llevar, traer"],
+     ["stagionato trenta mesi", "estacionado (madurado) treinta meses"]],
+    ["¿Quién no come nada en el desayuno? ¿Quién come mucho?",
+     "Buscá en el texto todas las frases con <i>anche</i> y con <i>invece</i>. ¿Qué indica cada una?",
+     "¿A qué hora son <i>colazione, pranzo, merenda</i> y <i>cena</i>? ¿Coinciden con los horarios argentinos?"],
+    "los <b>tortellini</b> son típicos de Bologna y Modena, y la tradición es comerlos <i>in brodo</i> (en caldo), "
+    "sobre todo en Navidad. Y en Italia se cena más temprano que en Argentina: entre las 19:30 y las 21.")
+
+LETTURE[11] = lettura("Alla Trattoria da Maria",
+    [esc("Roma, Trastevere. Sabato sera. Martín e Lucía entrano in una trattoria."),
+     dialogo([("Cameriera", "Buonasera! Ecco il menù. Intanto volete ordinare qualcosa da bere?"),
+              ("Lucía", "Sì, grazie. Una bottiglia d'acqua naturale."),
+              ("Martín", "E per me una birra, per favore."),
+              ("Cameriera", "Benissimo. Volete un antipasto?"),
+              ("Martín", "Per antipasto io prendo gli affettati: il prosciutto e il salame."),
+              ("Lucía", "Per me invece una bruschetta al pomodoro."),
+              ("Cameriera", "E per primo?"),
+              ("Martín", "Io prendo gli spaghetti alla carbonara. Sono di Roma, no?"),
+              ("Cameriera", "Sì, sono il piatto tipico di Roma! E Lei, signora?"),
+              ("Lucía", "Io non voglio il primo. Avete un piatto del giorno?"),
+              ("Cameriera", "Sì, la frittura di pesce. Oppure può prendere la parmigiana di melanzane."),
+              ("Lucía", "Allora la parmigiana, grazie. Sono vegetariana."),
+              ("Cameriera", "Vuole anche un contorno? Abbiamo l'insalata mista, le patate fritte..."),
+              ("Lucía", "Un'insalata mista, per favore."),
+              ("Cameriera", "E Lei, signore, non prende il secondo?"),
+              ("Martín", "No, per adesso va bene così. Ma dopo vogliamo il dolce: possiamo avere due tiramisù?"),
+              ("Cameriera", "Certo! I tiramisù della nonna Maria sono famosi.")]),
+     esc("Alla fine della cena."),
+     dialogo([("Martín", "Scusi, il conto, per favore."),
+              ("Cameriera", "Ecco. Pagate in contanti o con la carta?"),
+              ("Lucía", "Con la carta. Grazie, è tutto buonissimo!"),
+              ("Cameriera", "Grazie a voi! Buonanotte e... in bocca al lupo per l'esame di italiano!"),
+              ("Martín e Lucía", "Crepi!")])],
+    [["intanto", "mientras tanto"], ["la bottiglia", "botella"], ["gli affettati", "fiambres"],
+     ["il piatto tipico", "plato típico"], ["la frittura di pesce", "fritura de pescado"],
+     ["la parmigiana di melanzane", "berenjenas a la parmesana"], ["per adesso", "por ahora"],
+     ["dopo", "después"], ["il conto", "la cuenta"], ["in contanti / con la carta", "en efectivo / con tarjeta"],
+     ["l'esame", "el examen"]],
+    ["¿Qué pide cada uno de antipasto, primo y contorno? ¿Quién no pide el segundo?",
+     "Buscá todos los verbos <i>volere</i> y <i>potere</i> del diálogo y decí a qué persona corresponden.",
+     "Buscá los sustantivos en plural con su artículo (<i>gli affettati, le patate...</i>) y escribí el singular."],
+    "la <b>carbonara</b> romana tradicional se hace con <i>guanciale</i> (cachete de cerdo curado), <i>pecorino romano</i>, "
+    "huevo y pimienta: <b>sin crema</b>. Ponerle crema es, para un romano, casi una ofensa.")

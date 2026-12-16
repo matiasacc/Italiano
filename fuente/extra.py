@@ -34,6 +34,14 @@ ASCOLTA_QR = {
     ["Película", "<b>Benvenuti al Sud</b> — Luca Miniero (2010)", "Comedia: un milanés trasladado a un pueblo cerca de Nápoles. Mucha comida, mucho café.", YT + "Benvenuti+al+Sud+trailer"],
     ["Fotos", "Gran Caffè Gambrinus, Napoli", "El bar de la Lettura.", COMMONS + "Gran+Caff%C3%A8+Gambrinus"],
     ["Fotos", "Mont-Saint-Michel", "El monumento del ej. 8 de la tarea (ver Lo sapevi).", COMMONS + "Mont-Saint-Michel"]],
+10: [["Canción", "<b>Viva la pappa col pomodoro</b> — Rita Pavone (1964)", "Clásica y pegadiza: la <i>pappa col pomodoro</i> es una sopa toscana de pan y tomate.", YT + "Rita+Pavone+Viva+la+pappa+col+pomodoro"],
+    ["Película", "<b>Pranzo di Ferragosto</b> — Gianni Di Gregorio (2008)", "Un almuerzo de feriado en Roma con cuatro señoras mayores: comida casera y conversación lenta y clara.", YT + "Pranzo+di+Ferragosto+trailer"],
+    ["Video", "Easy Italian: qué comen los italianos", "Entrevistas en la calle sobre <i>colazione, pranzo e cena</i>, con subtítulos.", YT + "Easy+Italian+colazione+pranzo+cena"],
+    ["Fotos", "Bistecca alla fiorentina", "La del Lo sapevi: gruesa y jugosa.", COMMONS + "Bistecca+alla+fiorentina"]],
+11: [["Película", "<b>La cena</b> — Ettore Scola (1998)", "Toda la película pasa en una noche, dentro de un restaurante de Roma: pedidos, mozos y mesas.", YT + "La+cena+Ettore+Scola+1998"],
+    ["Canción", "<b>Tu vuò fà l'americano</b> — Renato Carosone (1956)", "Se burla del italiano que imita a los americanos. Ritmo contagioso; está en dialecto napolitano.", YT + "Renato+Carosone+Tu+vu%C3%B2+f%C3%A0+l%27americano"],
+    ["Video", "Easy Italian: ordinare al ristorante", "Cómo se pide en un restaurante real, con subtítulos.", YT + "Easy+Italian+ordinare+al+ristorante"],
+    ["Fotos", "Spaghetti alla carbonara", "La receta romana original, sin crema.", COMMONS + "Spaghetti+alla+carbonara"]],
 }
 
 ASCOLTA = {
@@ -134,6 +142,26 @@ ESERCIZI = {
      "Per me un cornetto e un cappuccino, per favore. Quant'è?"),
     ("Respondé <i>Come stai?</i> si estás muy bien · más o menos · mal.", "Benissimo / Molto bene, grazie · Così così · Male"),
     ("Corregí: <i>A colazione mangio un biscotti.</i>", "A colazione mangio un biscotto / i biscotti / dei biscotti.")],
+10: [("Invertí el adjetivo (masc. ↔ fem.): <i>vino bianco → carne ___ · pranzo abbondante → cena ___ · cibo biologico → frutta ___ · formaggio fresco → insalata ___</i>",
+      "bianca · abbondante · biologica · fresca"),
+     ("¿<i>Anche</i> o <i>invece</i>? <i>Io bevo vino rosso, ___ Marta beve vino bianco. · Paolo è vegetariano e ___ Lucia non mangia carne.</i>",
+      "invece · anche"),
+     ("Conjugá <i>mangiare</i>: io · tu · lei · noi · loro.", "mangio · mangi · mangia · mangiamo · mangiano"),
+     ("Traducí: <i>Desayuno a las 7. · Almuerzo a la una. · Ceno a las 9.</i>",
+      "Faccio colazione alle sette. · Pranzo all'una. · Ceno alle nove."),
+     ("Escribí: 30 años · 31 años · 38 años.", "trent'anni · trentun anni · trentotto anni"),
+     ("¿<i>Fresco</i> o <i>freddo</i>? una birra ___ · un vino bianco ___ (10 °C) · una mozzarella ___ (recién hecha).",
+      "fredda · fresco · fresca")],
+11: [("Artículo plural: il pomodoro · l'affettato · lo spaghetto · la patata · l'insalata · lo zaino · il cameriere · l'acqua.",
+      "i pomodori · gli affettati · gli spaghetti · le patate · le insalate · gli zaini · i camerieri · le acque"),
+     ("Completá con <i>volere</i>: <i>Io non ___ il primo. Voi ___ ordinare? Loro ___ il dolce. Tu ___ un caffè?</i>",
+      "voglio · volete · vogliono · vuoi"),
+     ("Completá con <i>potere</i>: <i>Io non ___ mangiare dolci. Noi ___ ordinare adesso. Lei ___ prendere la parmigiana.</i>",
+      "posso · possiamo · può"),
+     ("Ordená el menú: tiramisù · bruschetta · bistecca · lasagne · patate fritte.",
+      "antipasto: bruschetta · primo: lasagne · secondo: bistecca · contorno: patate fritte · dolce: tiramisù"),
+     ("Pedí una botella de agua sin gas y la cuenta.", "Una bottiglia d'acqua naturale, per favore. · Il conto, per favore."),
+     ("Te dicen <i>In bocca al lupo!</i> antes de un examen. ¿Qué respondés?", "Crepi! (o Crepi il lupo!)")],
 }
 
 
