@@ -42,6 +42,10 @@ ASCOLTA_QR = {
     ["Canción", "<b>Tu vuò fà l'americano</b> — Renato Carosone (1956)", "Se burla del italiano que imita a los americanos. Ritmo contagioso; está en dialecto napolitano.", YT + "Renato+Carosone+Tu+vu%C3%B2+f%C3%A0+l%27americano"],
     ["Video", "Easy Italian: ordinare al ristorante", "Cómo se pide en un restaurante real, con subtítulos.", YT + "Easy+Italian+ordinare+al+ristorante"],
     ["Fotos", "Spaghetti alla carbonara", "La receta romana original, sin crema.", COMMONS + "Spaghetti+alla+carbonara"]],
+12: [["Canción", "<b>Ma che bontà</b> — Mina (1977)", "Una lista de comidas cantada con humor: ideal para el vocabulario de la lezione 3.", YT + "Mina+Ma+che+bont%C3%A0"],
+    ["Película", "<b>Pane e cioccolata</b> — Franco Brusati (1974)", "Nino Manfredi es un italiano que trabaja de mozo en Suiza: restaurantes, pedidos y mucha comedia.", YT + "Pane+e+cioccolata+Nino+Manfredi"],
+    ["Video", "Easy Italian: pagare al bar", "Cómo se pide y se paga en un bar real: <i>cassa, scontrino, banco</i>.", YT + "Easy+Italian+bar+scontrino"],
+    ["Fotos", "Coppa piacentina", "La <i>coppa</i> (nuestra bondiola) del Lo sapevi.", COMMONS + "Coppa+piacentina"]],
 }
 
 ASCOLTA = {
@@ -162,6 +166,16 @@ ESERCIZI = {
       "antipasto: bruschetta · primo: lasagne · secondo: bistecca · contorno: patate fritte · dolce: tiramisù"),
      ("Pedí una botella de agua sin gas y la cuenta.", "Una bottiglia d'acqua naturale, per favore. · Il conto, per favore."),
      ("Te dicen <i>In bocca al lupo!</i> antes de un examen. ¿Qué respondés?", "Crepi! (o Crepi il lupo!)")],
+12: [("Ordená el diálogo: <i>Per quando? · Pronto? · A che nome? · Pronto, vorrei prenotare un tavolo per due. · Per oggi a pranzo. · Gherardi.</i>",
+      "Pronto? → Pronto, vorrei prenotare un tavolo per due. → Per quando? → Per oggi a pranzo. → A che nome? → Gherardi."),
+     ("¿<i>Prego</i> o <i>per favore</i>? 1. El mozo te muestra la mesa. 2. Pedís el menú. 3. Te dan las gracias. 4. Pedís la cuenta.",
+      "Prego · Per favore · Prego · Per favore"),
+     ("Uní el verbo: <i>pagare · ordinare · bere · prenotare</i> → un tavolo · con la carta · da mangiare · acqua frizzante.",
+      "prenotare un tavolo · pagare con la carta · ordinare da mangiare · bere acqua frizzante"),
+     ("¿Cómo pedís la cuenta en el bar y en el restaurante?", "Al bar: Quant'è? · Al ristorante: Il conto, per favore."),
+     ("Completá con <i>a</i> + artículo: <i>pizza ___ funghi · spaghetti ___ carbonara · cornetto ___ cioccolato · tè ___ limone</i>",
+      "ai · alla · al · al"),
+     ("Escribí los ordinales del 1.º al 10.º.", "primo, secondo, terzo, quarto, quinto, sesto, settimo, ottavo, nono, decimo")],
 }
 
 

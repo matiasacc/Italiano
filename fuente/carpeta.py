@@ -16,6 +16,7 @@ CLASES = [
     ("18/11", "Al bar: desayuno, prendere, plural, precios", "3A (págs. 39–41)"),
     ("25/11", "Comidas del día, il cibo, adjetivos, anche / invece", "3B (págs. 42–43)"),
     ("09/12", "Al ristorante: menú, volere, potere, artículos plurales", "3C (págs. 44–45)"),
+    ("16/12", "Reservar y pagar: vorrei, prego, al / ai / alla", "3D (págs. 46–47)"),
 ]
 
 
@@ -980,6 +981,97 @@ def clases():
     s += ascolta_qr(ASCOLTA_QR[11], "c11")
     s += ejercicios(ESERCIZI[11])
     s += tarea("Resumen de gramática, págs. 144–145 · pág. 144, ej. 1 y 2 · pág. 145, ej. 3 a 8 · pág. 197, ej. 12, 13 y 14.")
+    # ================================================================ CLASE 12
+    s += [h1("Clase 12 — 16/12"), info("Libro: Lezione 3D <i>Vorrei prenotare un tavolo</i> (págs. 46–47) · Gramática pág. 144"),
+          sec("En clase"),
+          h2("1. Repaso de la tarea")]
+    s += tabla([["Tema", "Regla", "Ejemplo"],
+                ["Plural de <i>amico / amica</i>", "masc. <b>-ci</b> (suena \"chi\") · fem. <b>-che</b> (suena \"ke\")", "gli amici (a-MI-chi) · le amiche (a-MI-ke)"],
+                ["Verbos en <b>-ere</b>", "-o, -i, <b>-e</b>, -iamo, <b>-ete</b>, <b>-ono</b>", "prendo, prendi, prend<b>e</b> (también Lei, formal), prendiamo, prend<b>ete</b>, prend<b>ono</b>"],
+                ["<i>il latte</i>", "el plural existe pero no se usa (incontable)", "un bicchiere di latte"],
+                ["<i>l'uovo → le uova</i>", "masc. en singular, <b>fem. en plural</b>", "Mangio due uova."]],
+               [32, 60, 78])
+
+    s += [h2("2. <i>Pizza ai funghi</i>: la preposición articulada")]
+    s += [p("<b>a + artículo</b> se juntan en una sola palabra. Con comida indica el <b>sabor</b> o el ingrediente principal. "
+            "Al principio se aprende con el uso.")]
+    s += tabla([["a +", "il", "lo", "l'", "la", "i", "gli", "le"],
+                ["=", "<b>al</b>", "<b>allo</b>", "<b>all'</b>", "<b>alla</b>", "<b>ai</b>", "<b>agli</b>", "<b>alle</b>"],
+                ["Ej.", "tè al limone", "—", "pasta all'arrabbiata", "spaghetti alla carbonara", "pizza ai funghi", "—", "pasta alle vongole"]],
+               [12, 24, 14, 30, 30, 24, 14, 22])
+    s += nota("ya lo venías usando sin saberlo: <i>cornetto <b>al</b> cioccolato, bruschetta <b>al</b> pomodoro, cornetto <b>alla</b> crema</i>.")
+
+    s += [h2("3. Ordinales y pronunciación")]
+    s += tabla([["1.º primo", "2.º secondo", "3.º terzo", "4.º quarto", "5.º quinto"],
+                ["6.º sesto", "7.º settimo", "8.º ottavo", "9.º nono", "10.º decimo"]],
+               [34, 34, 34, 34, 34], encabezado=False)
+    s += pron([["quinto", "KUIN-to", "quinto (la <i>qu</i> suena \"ku\")"],
+               ["Lucia", "lu-CHI-a", "nombre (ci = \"chi\")"],
+               ["Franchi", "FRAN-ki", "apellido (chi = \"ki\")"],
+               ["Mattia", "mat-TI-a", "nombre de varón"],
+               ["vogliono", "VO-llo-no", "quieren (gli ≈ \"ll\")"],
+               ["il pollo arrosto", "POL-lo ar-ROS-to", "pollo asado (al horno o a la parrilla)"]])
+
+    s += [h2("4. Pagar (pág. 46–47)")]
+    s += pron([["Posso pagare con la carta?", "POS-so pa-GA-re", "¿Puedo pagar con tarjeta?"],
+               ["la carta di credito", "KAR-ta di KRE-di-to", "tarjeta de crédito (\"la carta\")"],
+               ["il Bancomat", "BAN-ko-mat", "tarjeta de débito y también el cajero automático"],
+               ["pagare in contanti", "kon-TAN-ti", "pagar en efectivo"],
+               ["la cassa", "KAS-sa", "la caja"],
+               ["lo scontrino", "skon-TRI-no", "el ticket"]],
+              (50, 40, 80))
+    s += tabla([["Dónde", "Para pagar", "Cómo funciona"],
+                ["<b>al bar</b>", "<b>Quant'è?</b>", "En la barra (<i>il banco</i>). En muchos bares primero se paga en la <i>cassa</i>: <b>fare lo scontrino</b>, y con el ticket se pide."],
+                ["<b>al ristorante</b>", "<b>Il conto, per favore.</b>", "El mozo trae la cuenta a la mesa."]],
+               [28, 42, 100])
+    s += sapevi("en los bares de las ciudades italianas es común pagar primero en la caja, recibir el <i>scontrino</i> y recién después pedir en la barra mostrándolo. "
+                "Y en el restaurante, la cuenta suele incluir el <b>coperto</b> (cubierto): un cargo fijo por persona.")
+
+    s += [h2("5. Cortesía: <i>vorrei, prego, per favore</i>")]
+    s += tabla([["Palabra", "Uso", "Ejemplo"],
+                ["<b>vorrei</b> (vor-REI)", "pedir algo de forma amable (\"quisiera\")", "Vorrei prenotare un tavolo."],
+                ["<b>voglio</b> (VO-llo)", "suena a orden: evitarlo al pedir", "<strike>Voglio prenotare un tavolo.</strike>"],
+                ["<b>prego</b> (PRE-go)", "ofrecer o ceder algo: hacerte sentar, abrir la puerta, dar el paso, darte algo; y \"de nada\"", "Prego, signori. · Ecco il dolce, prego!"],
+                ["<b>per favore</b>", "pedir algo", "Posso avere il menù, per favore?"],
+                ["<b>grazie</b>", "agradecer", "Grazie! — Prego!"]],
+               [32, 70, 68])
+
+    s += [h2("6. Vocabulario del restaurante")]
+    s += pron([["prendere", "PREN-de-re", "pedir / tomar: <i>Io prendo una pizza ai funghi.</i>"],
+               ["prenotare", "pre-no-TA-re", "reservar"],
+               ["il calice", "KA-li-che", "la copa (de vino): <i>un calice di vino</i>"],
+               ["la coppa", "KOP-pa", "≠ calice: trofeo, o el embutido de cuello de cerdo (≈ bondiola)"],
+               ["la pancetta coppata", "pan-CHET-ta kop-PA-ta", "panceta arrollada con bondiola en el medio"],
+               ["le persone", "per-SO-ne", "personas: <i>un tavolo per due persone</i>"],
+               ["Pronto?", "PRON-to", "¿Hola? (solo al atender el teléfono)"]])
+    s += nota("<i>il calice</i> es masculino aunque en español \"la copa\" sea femenino.")
+    s += sapevi("la <b>coppa</b> (o <i>capocollo</i>) se hace con el cuello del cerdo, igual que nuestra bondiola. "
+                "La <i>coppa piacentina</i>, de Piacenza, tiene denominación de origen protegida.")
+
+    s += [sec("Del libro"),
+          h2("7. <i>Un tavolo per due</i> (pág. 46): los diálogos ordenados")]
+    s += tabla([["Diálogo", "Orden"],
+                ["<b>C</b> (1.º: la reserva por teléfono)",
+                 "Pronto? → Pronto, buongiorno, vorrei prenotare un tavolo per due persone. → Per quando? → Per oggi a pranzo. → A che nome? → Gherardi. → Un tavolo, per pranzo... Gherardi. A dopo, allora. → Grazie, arrivederci."],
+                ["<b>A</b> (2.º: la llegada)",
+                 "Salve, abbiamo una prenotazione per due persone. → A che nome? → Gherardi. → Gherardi, sì. Prego, signori. Va bene questo tavolo? → Va benissimo, grazie."],
+                ["<b>B</b> (3.º: la cuenta)",
+                 "Il conto, per favore. → Subito, signore. → Posso pagare con la carta? → Certo!"]],
+               [40, 130])
+    s += tabla([["1c — ¿Prego o per favore?", ""],
+                ["1. (el mozo muestra la mesa)", "<b>Prego!</b>"], ["2. ___, posso avere il menù?", "<b>Per favore</b>"],
+                ["3. Grazie! — ___!", "<b>Prego!</b>"], ["4. Il conto, ___!", "<b>per favore</b>"]],
+               [100, 70])
+    s += tabla([["2a — Verbo", "Expresiones"],
+                ["pagare", "con la carta, in contanti"], ["prendere", "un antipasto, un primo, un secondo, un contorno"],
+                ["bere", "acqua naturale, acqua frizzante"], ["ordinare", "da bere, da mangiare"], ["prenotare", "un tavolo"]],
+               [40, 130])
+    s += sapevi("en la pág. 47 están las <b>diez palabras cortas más usadas</b> del italiano: "
+                "<i>e, il, un, di, a, in, sì, ma, non, che</i>. Con esas diez ya entendés una parte enorme de cualquier texto.")
+    s += LETTURE[12]
+    s += ascolta_qr(ASCOLTA_QR[12], "c12")
+    s += ejercicios(ESERCIZI[12])
+    s += tarea("pág. 197, ej. 15, 16, 17 y 18 · pág. 198, ej. 19, 20, 21, 22 y 23.")
     return s
 
 
