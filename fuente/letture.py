@@ -375,3 +375,53 @@ LETTURE[13] = lettura("Cerco casa a Napoli",
      "¿Cuál elegirías vos? Respondé en italiano: <i>Preferisco... perché...</i>"],
     "<b>palazzo</b> no es un palacio: es cualquier edificio de departamentos. Y el apellido <b>Esposito</b>, el más común de Nápoles, "
     "viene de <i>esposto</i> (\"expuesto\"): así se anotaba a los chicos abandonados en los orfanatos.")
+
+
+def da_leggere(titulo, sottotitolo, parrafos, glosario, nota_txt=None):
+    from reportlab.platypus import PageBreak
+    s = [PageBreak(), sec("Da leggere"), h2(titulo), info(sottotitolo)]
+    for par in parrafos:
+        s.append(p(par))
+    filas = [["Parola", "Significado", "Parola", "Significado"]]
+    for i in range(0, len(glosario), 2):
+        a = glosario[i]; b = glosario[i + 1] if i + 1 < len(glosario) else ["", ""]
+        filas.append(a + b)
+    s += tabla(filas, [38, 47, 38, 47])
+    if nota_txt:
+        s += nota(nota_txt)
+    return s
+
+
+DA_LEGGERE = {
+13: da_leggere("Venezia: una città costruita sull'acqua",
+    "Breve articolo di ingegneria e storia · nivel: un poco más alto que la clase, con glosario",
+    ["Venezia è una città unica al mondo: non ha strade per le macchine, ma canali. I palazzi, le chiese e le case "
+     "sono costruiti su più di cento piccole isole, in una laguna. Ma il terreno della laguna non è solido: è fango, "
+     "sabbia e argilla. Come è possibile costruire una città così?",
+     "La risposta è sotto l'acqua. I veneziani costruiscono le fondamenta con milioni di <b>pali di legno</b>. "
+     "I pali sono di quercia, di larice o di ontano, e sono lunghi da due a quattro metri. Gli operai li battono nel fango, "
+     "uno vicino all'altro, fino allo strato di argilla compatta, il <i>caranto</i>. Sopra i pali mettono una piattaforma "
+     "di legno, e sopra la piattaforma la pietra d'Istria, una pietra bianca che non assorbe l'acqua. Solo dopo arrivano i mattoni "
+     "e il palazzo.",
+     "Ma il legno nell'acqua non marcisce? Normalmente sì. Però a Venezia i pali sono sempre sotto il fango, senza ossigeno: "
+     "i batteri non possono vivere e il legno non si decompone. Anzi, con i secoli i minerali dell'acqua entrano nel legno "
+     "e il palo diventa duro, quasi come una pietra. Per esempio, sotto la basilica della Salute ci sono più di un milione di pali, "
+     "e sono lì dal 1631.",
+     "Per un ingegnere, Venezia è un grande esempio di <b>fondazione su pali</b>: il peso dell'edificio non va sul fango morbido, "
+     "ma scende lungo i pali fino a uno strato più resistente. Una parte del carico va anche nell'attrito tra il palo e il terreno. "
+     "È lo stesso principio che oggi usiamo, con il cemento armato, per costruire ponti e grattacieli.",
+     "Oggi il problema di Venezia è un altro: l'<b>acqua alta</b>. In inverno, con il vento e la luna, il mare entra nella laguna "
+     "e Piazza San Marco va sotto l'acqua. Per questo c'è il MOSE: 78 paratoie mobili, grandi porte di acciaio sul fondo del mare. "
+     "Normalmente sono piene d'acqua e restano giù. Quando arriva l'acqua alta, gli ingegneri pompano aria dentro le paratoie: "
+     "diventano leggere, si alzano e chiudono la laguna. Dal 2020 il MOSE protegge la città. È un'opera molto costosa e molto discussa, "
+     "ma funziona.",
+     "Così Venezia è sempre una città speciale: una casa sull'acqua, appoggiata su una foresta capovolta."],
+    [["il fango · la sabbia · l'argilla", "barro · arena · arcilla"], ["le fondamenta", "los cimientos"],
+     ["il palo di legno", "pilote de madera"], ["la quercia · il larice · l'ontano", "roble · alerce · aliso"],
+     ["battere", "golpear, hincar"], ["il mattone", "ladrillo"], ["marcire", "pudrirse"], ["anzi", "al contrario, es más"],
+     ["il carico · l'attrito", "la carga · el rozamiento"], ["il cemento armato", "hormigón armado"],
+     ["il grattacielo", "rascacielos"], ["la paratoia", "compuerta"], ["pompare", "bombear"],
+     ["leggero", "liviano"], ["una foresta capovolta", "un bosque dado vuelta"]],
+    "es la idea de un pilote que trabaja <b>por punta</b> (apoya en el <i>caranto</i>) y <b>por fuste</b> (rozamiento lateral). "
+    "MOSE = <i>MOdulo Sperimentale Elettromeccanico</i>, y también hace referencia a Moisés, que abrió las aguas."),
+}

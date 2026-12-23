@@ -1,5 +1,5 @@
 from comun import *
-from letture import LETTURE
+from letture import LETTURE, DA_LEGGERE
 from extra import ASCOLTA, ascolta, ASCOLTA_QR, ascolta_qr, ESERCIZI, ejercicios, soluciones
 from verbos import VERBOS
 
@@ -40,7 +40,8 @@ def portada(paginas=None):
                 ["<font color='#2E7D32'><b>Lo sapevi?</b></font>", "Dato curioso o de contexto."],
                 ["<font color='#1F3A5F'><b>LETTURA</b></font>", "Texto o diálogo sobre Italia, con lo visto hasta esa clase."],
                 ["<font color='#1F3A5F'><b>DA ASCOLTARE E DA VEDERE</b></font>", "Canciones, películas y videos relacionados."],
-                ["<font color='#1F3A5F'><b>METTITI ALLA PROVA</b></font>", "Ejercicios. Soluciones en el anexo."]],
+                ["<font color='#1F3A5F'><b>METTITI ALLA PROVA</b></font>", "Ejercicios. Soluciones en el anexo."],
+                ["<font color='#1F3A5F'><b>DA LEGGERE</b></font>", "Texto de una página (artículo, cuento, informe) para leer tranquilo."]],
                [55, 115])
     return s
 
@@ -1154,6 +1155,7 @@ def clases():
     s += ascolta_qr(ASCOLTA_QR[13], "c13")
     s += ejercicios(ESERCIZI[13])
     s += tarea("pág. 48, Videocorso · pág. 50, Test de la Lezione 3 · Vocabulario pág. 166.")
+    s += DA_LEGGERE[13]
     return s
 
 
