@@ -46,6 +46,10 @@ ASCOLTA_QR = {
     ["Película", "<b>Pane e cioccolata</b> — Franco Brusati (1974)", "Nino Manfredi es un italiano que trabaja de mozo en Suiza: restaurantes, pedidos y mucha comedia.", YT + "Pane+e+cioccolata+Nino+Manfredi"],
     ["Video", "Easy Italian: pagare al bar", "Cómo se pide y se paga en un bar real: <i>cassa, scontrino, banco</i>.", YT + "Easy+Italian+bar+scontrino"],
     ["Fotos", "Coppa piacentina", "La <i>coppa</i> (nuestra bondiola) del Lo sapevi.", COMMONS + "Coppa+piacentina"]],
+13: [["Canción", "<b>Una casetta in Canadà</b> — Carla Boni (1957)", "Canción alegre sobre una casita con jardín: vocabulario de la casa y melodía fácil de seguir.", YT + "Una+casetta+in+Canad%C3%A0+Carla+Boni"],
+    ["Canción", "<b>Azzurro</b> — Adriano Celentano (1968)", "Un verano solo en la ciudad: <i>il pomeriggio è troppo azzurro...</i> Uno de los clásicos más cantados de Italia.", YT + "Adriano+Celentano+Azzurro"],
+    ["Película", "<b>La grande bellezza</b> — Paolo Sorrentino (2013)", "Roma desde las terrazas y los palazzi del centro. Ganó el Oscar a mejor película extranjera.", YT + "La+grande+bellezza+trailer"],
+    ["Fotos", "Quartieri Spagnoli, Napoli", "Los palazzi con balcones de la Lettura.", COMMONS + "Quartieri+Spagnoli+Napoli"]],
 }
 
 ASCOLTA = {
@@ -176,6 +180,13 @@ ESERCIZI = {
      ("Completá con <i>a</i> + artículo: <i>pizza ___ funghi · spaghetti ___ carbonara · cornetto ___ cioccolato · tè ___ limone</i>",
       "ai · alla · al · al"),
      ("Escribí los ordinales del 1.º al 10.º.", "primo, secondo, terzo, quarto, quinto, sesto, settimo, ottavo, nono, decimo")],
+13: [("Escribí el contrario: nuovo · economico · silenzioso · piccolo · alto · bello · pulito · comodo.",
+      "vecchio · caro · rumoroso · grande · basso · brutto · sporco · scomodo"),
+     ("Conjugá <i>dormire</i>: io · tu · lei · noi · voi · loro.", "dormo · dormi · dorme · dormiamo · dormite · dormono"),
+     ("¿En qué stanza? cucinare · guardare la TV · dormire · fare la doccia.", "cucina · soggiorno · camera da letto · bagno"),
+     ("Traducí: <i>Me ducho a las 7. · Me baño a la noche.</i>", "Faccio la doccia alle sette. · Faccio il bagno la sera."),
+     ("¿<i>In centro</i> o <i>in periferia</i>? Una villetta con giardino, lontano dal centro.", "in periferia"),
+     ("Corregí: <i>Abito in un palazzo, è un palacio molto bello.</i>", "Abito in un palazzo: è un edificio molto bello (palazzo = edificio).")],
 }
 
 

@@ -17,6 +17,7 @@ CLASES = [
     ("25/11", "Comidas del día, il cibo, adjetivos, anche / invece", "3B (págs. 42–43)"),
     ("09/12", "Al ristorante: menú, volere, potere, artículos plurales", "3C (págs. 44–45)"),
     ("16/12", "Reservar y pagar: vorrei, prego, al / ai / alla", "3D (págs. 46–47)"),
+    ("23/12", "La casa: stanze, adjetivos contrarios, dormire", "4A (págs. 52–53)"),
 ]
 
 
@@ -1072,6 +1073,87 @@ def clases():
     s += ascolta_qr(ASCOLTA_QR[12], "c12")
     s += ejercicios(ESERCIZI[12])
     s += tarea("pág. 197, ej. 15, 16, 17 y 18 · pág. 198, ej. 19, 20, 21, 22 y 23.")
+    # ================================================================ CLASE 13
+    s += [h1("Clase 13 — 23/12"), info("Libro: Lezione 4 <i>Casa e città</i> · 4A <i>La casa</i> (págs. 52–53) · Vocabulario pág. 166"),
+          sec("En clase"),
+          h2("1. Repaso de la tarea")]
+    s += pron([["cattivo / cattiva", "kat-TI-vo", "malo; travieso (un chico); comida en mal estado o fea"],
+               ["bevete", "be-VE-te", "ustedes toman (bere)"]])
+    s += nota("<i>pagare una birra</i> es ambiguo: puede ser pagarla o invitarla. Para tomarla se dice <i>bevo una birra</i>. "
+              "Y <i>cattivo</i> es lo contrario de <i>buono</i>: <i>Il caffè è cattivo</i> = el café es feo.")
+
+    s += [h2("2. Dónde vivís: tipos de casa")]
+    s += pron([["il palazzo", "pa-LAT-tso", "edificio (¡no palacio!)"],
+               ["l'appartamento", "ap-par-ta-MEN-to", "departamento"],
+               ["la villetta", "vil-LET-ta", "casa separada de las otras, con patio y pasto"],
+               ["l'albergo / l'hotel", "al-BER-go", "hotel"],
+               ["l'agriturismo", "a-gri-tu-RIS-mo", "casa de campo con alojamiento y comida"],
+               ["il quartiere", "kuar-TIE-re", "el barrio"],
+               ["in centro / in periferia", "in CHEN-tro / pe-ri-fe-RI-a", "en el centro / en las afueras"]],
+              (45, 50, 75))
+    s += nota("<b>periferia</b> se dice pe-ri-fe-RI-a: el acento no siempre cae en la anteúltima sílaba. Si no está escrito, hay que aprenderlo con la palabra.")
+    s += sapevi("el apellido <b>Esposito</b> viene de <i>esposto</i> (\"expuesto\"): así se anotaba a los chicos abandonados en la <i>ruota</i> de los orfanatos de Nápoles. "
+                "Hoy es uno de los apellidos más comunes del sur de Italia.")
+
+    s += [h2("3. Adjetivos contrarios (pág. 52)")]
+    s += tabla([["Adjetivo", "Se pronuncia", ">< Contrario", "Se pronuncia"],
+                ["nuovo", "NUO-vo", "vecchio", "VEK-kio"], ["economico", "e-ko-NO-mi-ko", "caro", "KA-ro"],
+                ["silenzioso", "si-len-TSIO-so", "rumoroso", "ru-mo-RO-so"], ["piccolo", "PIK-ko-lo", "grande", "GRAN-de"],
+                ["alto", "AL-to", "basso", "BAS-so"], ["bello", "BEL-lo", "brutto", "BRUT-to"],
+                ["pulito", "pu-LI-to", "sporco", "SPOR-ko"], ["comodo", "KO-mo-do", "scomodo", "SKO-mo-do"]],
+               [35, 35, 35, 35])
+    s += li("<b>caro</b> = costoso (y también \"querido\": <i>caro amico</i>).",
+            "<b>piccolo / grande</b> con personas habla de la <b>edad</b>, no del tamaño: <i>il figlio piccolo</i> = el hijo menor. "
+            "Para la altura se usa <b>alto / basso</b>.",
+            "<b>vecchio</b> con una casa no siempre es desventaja: puede ser antigua y en buen estado.")
+
+    s += [h2("4. Dentro casa: le stanze")]
+    s += pron([["la stanza", "STAN-tsa", "la pieza, el ambiente"],
+               ["la cucina", "ku-CHI-na", "cocina: <i>mangiare, cucinare</i>"],
+               ["il soggiorno", "sod-YOR-no", "living: <i>guardare la TV, stare con gli amici</i>"],
+               ["il bagno", "BA-ño", "baño: <i>fare la doccia, fare il bagno</i>"],
+               ["la camera (da letto)", "KA-me-ra da LET-to", "dormitorio, cuarto: <i>dormire</i>"],
+               ["lo studio", "STU-dio", "escritorio, donde se estudia o trabaja"],
+               ["la cantina", "kan-TI-na", "cuarto de cosas extra, sótano (y bodega de vino)"],
+               ["il garage", "ga-RAZH", "garaje"],
+               ["il balcone", "bal-KO-ne", "balcón"],
+               ["il terrazzo / la terrazza", "ter-RAT-tso", "terraza: balcón grande o la parte más alta de la casa, donde se puede subir"]],
+              (45, 40, 85))
+    s += tabla([["Objeto (pág. 53 y 166)", "Español", "Objeto", "Español"],
+                ["il frigorifero", "heladera", "il divano", "sillón"], ["la doccia", "ducha", "l'armadio", "ropero, placard"],
+                ["il letto", "cama", "il lavandino", "pileta, lavatorio"], ["lo specchio", "espejo", "la libreria", "biblioteca, estante"]],
+               [40, 45, 40, 45])
+    s += nota("<b>libreria</b> es falso amigo: en una casa es el mueble con estantes (y también una librería, el negocio).")
+
+    s += [h2("5. Ducharse y bañarse")]
+    s += [p("En italiano no hay un verbo como \"ducharse\": se usa <b>fare</b>.")]
+    s += tabla([["Italiano", "Español"],
+                ["<b>Faccio la doccia</b>.", "Me ducho."], ["<b>Faccio il bagno</b>.", "Me baño (en la bañera, o en el mar)."],
+                ["bagnare → bagnato", "mojar → mojado (no es bañarse)"]],
+               [60, 110])
+
+    s += [h2("6. Verbos en -ire: <i>dormire</i>")]
+    s += tabla([["Persona", "dormire", "Se pronuncia", "Desinenza"],
+                ["io", "dormo", "DOR-mo", "-o"], ["tu", "dormi", "DOR-mi", "-i"], ["lui / lei / Lei", "dorme", "DOR-me", "-e"],
+                ["noi", "dormiamo", "dor-MIA-mo", "-iamo"], ["voi", "dormite", "dor-MI-te", "<b>-ite</b>"], ["loro", "dormono", "DOR-mo-no", "-ono"]],
+               [35, 35, 35, 30])
+    s += nota("es igual que <i>prendere</i> salvo en <b>voi</b>: <i>prendete → dormite</i>. Igual se conjuga <b>sentire</b> (sentir, escuchar): "
+              "<i>sento, senti, sente, sentiamo, sentite, sentono</i>.")
+
+    s += [sec("Del libro"),
+          h2("7. <i>A casa di...</i> (pág. 52)")]
+    s += tabla([["Persona", "Vantaggi", "Svantaggi"],
+                ["Eleonora (Venezia, guida turistica)", "Il quartiere è silenzioso, non è in una zona turistica: dormono bene.",
+                 "L'appartamento è piccolo e caro: una sola stanza, zero spazio."],
+                ["Niccolò (Bari, cuoco)", "Zona fantastica (Bari Vecchia), una cucina grande con un tavolo per 12 persone.", "— (non ci sono svantaggi)"],
+                ["Maria Cristina (Milano, architetto)", "Appartamento nuovo, con un terrazzo: adora le piante.",
+                 "È rumoroso per il traffico: i bambini dormono male."]],
+               [40, 65, 65])
+    s += corr("<i>le piante</i> (las plantas) es el plural de <b>la pianta</b>: en el apunte quedó \"la piente / le piente\".")
+    s += LETTURE[13]
+    s += ascolta_qr(ASCOLTA_QR[13], "c13")
+    s += ejercicios(ESERCIZI[13])
+    s += tarea("pág. 48, Videocorso · pág. 50, Test de la Lezione 3 · Vocabulario pág. 166.")
     return s
 
 

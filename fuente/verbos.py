@@ -47,6 +47,12 @@ s += tabla([["Persona", "Desinenza", "prendere", "ripetere"],
            [32, 25, 35, 35])
 s += nota("frente a -are cambian solo lui (-e), voi (-ete) y loro (-ono). Acento de loro en la raíz: PREN-do-no.")
 
+s += [Paragraph("2.3 Regulares en -ire", H2)]
+s += tabla([["Persona", "Desinenza", "dormire", "sentire"],
+            ["io", "-o", "dormo", "sento"], ["tu", "-i", "dormi", "senti"], ["lui / lei / Lei", "-e", "dorme", "sente"],
+            ["noi", "-iamo", "dormiamo", "sentiamo"], ["voi", "<b>-ite</b>", "dormite", "sentite"], ["loro", "-ono", "dormono", "sentono"]],
+           [32, 25, 35, 35])
+
 s += [Paragraph("3. Irregulares", H2), p("No siguen la regla: se aprenden de memoria.")]
 s += tabla([["Persona", "ESSERE (ser / estar)", "AVERE (tener)", "FARE (hacer)"],
             ["io", "sono", "ho", "faccio"], ["tu", "sei", "hai", "fai"], ["lui / lei / Lei", "è", "ha", "fa"],
@@ -90,6 +96,7 @@ s += tabla([["Infinitivo", "Español", "Tipo", "Ejemplo", "Clase"],
             ["creare", "crear", "R -are", "Federico crea CoContest.", "7"],
             ["dire", "decir", "I", "Come si dice?", "4"],
             ["domandare", "preguntar", "R -are", "Domando all'insegnante.", "162"],
+            ["dormire", "dormir", "R -ire", "Dormiamo molto bene.", "13"],
             ["essere", "ser / estar", "I", "Sono argentino.", "2"],
             ["fare", "hacer", "I", "Faccio l'operaio. · Faccio colazione.", "6 · 10"],
             ["fermare", "parar, detener", "R -are", "—", "1"],
@@ -112,6 +119,7 @@ s += tabla([["Infinitivo", "Español", "Tipo", "Ejemplo", "Clase"],
             ["salutare", "saludar", "R -are", "Ti saluto.", "3"],
             ["scrivere", "escribir", "R -ere", "Come si scrive?", "4"],
             ["servire", "servir", "R -ire", "Che cosa Le posso servire?", "8"],
+            ["sentire", "sentir, escuchar", "R -ire", "Senti?", "13"],
             ["significare", "significar", "R -care", "Che significa?", "4"],
             ["studiare", "estudiar", "R -iare", "Studio italiano.", "5"],
             ["volere", "querer", "I (modale)", "Volete ordinare? · Vorrei... (= quisiera)", "2 · 8 · 11"]],
